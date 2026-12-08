@@ -1,0 +1,31 @@
+{
+  "dim": 64,
+  "walk_length": 40,
+  "num_walks": 10,
+  "feature_lr": "concat",
+  "feature_rf": "concat",
+  "tuning_networks": [
+    "M_PL_005",
+    "M_PL_010",
+    "M_PL_029",
+    "M_PL_044",
+    "M_PL_046",
+    "M_PL_048",
+    "M_PL_054",
+    "M_PL_059",
+    "M_PL_060_06",
+    "M_PL_072_04",
+    "M_PL_072_06",
+    "M_PL_074_01",
+    "M_PL_074_06",
+    "M_PL_074_07",
+    "M_PL_074_13"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "tol": 0.002,
+  "mean_val_auc": 0.7130787423451472
+}
