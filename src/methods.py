@@ -83,3 +83,5 @@ for _name, _fn in HEURISTICS.items():
     register(Method(_name, lambda split, _fn=_fn: _fn(split.train_matrix())))
 register(Method("SVD", svd_score, [{"k": k} for k in SVD_RANKS]))
 register(Method("Hybrid_PA_L3", hybrid_score, [{"alpha": a} for a in HYBRID_ALPHAS]))
+
+import src.node2vec_methods  # noqa: F401,E402
