@@ -1,0 +1,7 @@
+neg_scheme,method,n_networks,rho_all_mean,rho_all_median,share_rho_all_gt_0.5,rho_pos_mean,rho_neg_mean,auc_n2v_mean,auc_pa_mean,spearman_rho_all_vs_auc_gap
+degree_matched,N2V_LR,100,0.116,0.063,0.08,0.157,0.047,0.565,0.541,0.238
+degree_matched,N2V_RF,100,0.099,0.074,0.04,0.141,0.021,0.61,0.541,-0.074
+degree_matched,N2V_dot,100,-0.228,-0.236,0.0,-0.268,-0.193,0.547,0.541,-0.185
+uniform,N2V_LR,100,0.758,0.77,0.99,0.696,0.659,0.754,0.799,0.522
+uniform,N2V_RF,100,0.729,0.745,0.98,0.66,0.593,0.765,0.799,0.255
+uniform,N2V_dot,100,-0.157,-0.153,0.0,-0.231,-0.137,0.496,0.799,0.506
