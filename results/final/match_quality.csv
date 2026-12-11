@@ -1,0 +1,5 @@
+,logdp_gap_train,logdp_gap_train,logdp_gap_train,logdp_gap_val,logdp_gap_val,logdp_gap_val,logdp_gap_test,logdp_gap_test,logdp_gap_test,test_pos_frac_has_L3,test_pos_frac_has_L3,test_pos_frac_has_L3,test_neg_frac_has_L3,test_neg_frac_has_L3,test_neg_frac_has_L3
+,mean,median,max,mean,median,max,mean,median,max,mean,median,max,mean,median,max
+neg_scheme,,,,,,,,,,,,,,,
+degree_matched,0.168,0.11,1.463,0.131,0.064,1.48,0.125,0.079,1.26,0.745,0.811,1.0,0.702,0.765,1.0
+uniform,1.422,1.413,2.601,1.289,1.33,2.784,1.23,1.238,2.634,0.745,0.811,1.0,0.523,0.529,1.0
